@@ -161,3 +161,19 @@ It does not yet implement a complete operating system, filesystem, paging system
 ## Learning Objectives
 
 This project is an exploration of low-level systems programming, computer architecture and operating system fundamentals, with an emphasis on understanding what happens beneath the software interface.
+
+
+
+## Screenshots
+
+### 1. PLEXUS Main UI
+
+![PLEXUS Main UI](plexus-main-ui.png)
+
+### 2. Command Interface
+
+![Command Interface](command-interface.png)
+
+### 3. Hardware Diagnostic
+
+![Hardware Diagnostic](hardware-diagnostics.jpeg)
